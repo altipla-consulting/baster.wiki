@@ -1,5 +1,4 @@
 * [Home](Home)
 * [Features](Features)
 * [Getting started](Getting-started)
-* [Kubernetes guide](Kubernetes-guide)
 * [Configuration](Configuration)
