@@ -2,7 +2,7 @@
 
 We have an official and tagged Docker Hub image at: https://hub.docker.com/r/altipla/baster/
 
-In production use always a fixed tag to avoid unexpected updates. We use [SemVer](https://semver.org/) to version releases. Replace the word `VERSION_NUMBER` all over this document with the latest release on Docker Hub (e.g. `v2.0.2`)
+In production use always a fixed tag to avoid unexpected updates. We use [SemVer](https://semver.org/) to version releases. **Replace the word `VERSION_NUMBER` all over this document with the latest release on Docker Hub** (e.g. `v2.0.2`)
 
 ### Step 1: Configure service
 
