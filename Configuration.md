@@ -1,0 +1,1 @@
+Baster uses [HCL](https://github.com/hashicorp/hcl) to configure the application.
