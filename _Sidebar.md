@@ -1,2 +1,2 @@
-[Home](Home)
-[Features](Features)
+* [Home](Home)
+* [Features](Features)
