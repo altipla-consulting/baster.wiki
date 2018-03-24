@@ -2,7 +2,7 @@
 
 We have an official and tagged Docker Hub image at: https://hub.docker.com/r/altipla/baster/
 
-In production use always a fixed tag to avoid unexpected updates. We use [SemVer](https://semver.org/) to version releases.
+In production use always a fixed tag to avoid unexpected updates. We use [SemVer](https://semver.org/) to version releases. Replace the word `VERSION_NUMBER` all over this document with the latest release on Docker Hub (e.g. `v2.0.2`)
 
 ### Step 1: Configure service
 
@@ -57,7 +57,7 @@ spec:
     spec:
       containers:
       - name: baster
-        image: altipla/baster:latest
+        image: altipla/baster:VERSION_NUMBER
         volumeMounts:
         - name: service-account
           mountPath: /etc/service-account
@@ -70,7 +70,7 @@ spec:
           name: https
         env:
         - name: VERSION
-          value: latest
+          value: VERSION_NUMBER
         - name: GOOGLE_APPLICATION_CREDENTIALS
           value: /etc/service-account/service-account.json
         resources:
