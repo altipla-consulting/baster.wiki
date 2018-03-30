@@ -3,3 +3,7 @@
 * [Getting started](Getting-started)
 * [Configuration](Configuration)
   * [LetsEncrypt](LetsEncrypt)
+  * [Redirects](Redirects)
+  * [CORS](CORS)
+  * [BigQuery Monitoring](BigQuery-Monitoring)
+  * [InfluxDB-Monitoring](InfluxDB-Monitoring)
