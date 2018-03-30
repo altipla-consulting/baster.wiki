@@ -1,5 +1,5 @@
 
-LetsEncrypt (aka. ACME for the protocol name) support only needs your email. The email will be used to signup for LetsEncrypt (if needed) so they can send any important notifications to you.
+LetsEncrypt support (aka. ACME for the protocol name) only needs your email. The email will be used to signup for LetsEncrypt (if needed) so they can send any important notifications to you.
 
 ```hcl
 acme {
