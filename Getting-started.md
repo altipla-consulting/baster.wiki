@@ -32,7 +32,43 @@ After changing the IP apply the file with `kubectl apply -f [file].yml` to creat
 
 ### Step 2: Create the service account configmap.
 
+Baster needs a Google service account to access Cloud Datastore, where it stores the generated certificates. Go to the [Cloud Console](https://console.cloud.google.com/iam-admin/serviceaccounts/project) and create a new service account with `Cloud Datastore User` as the permission. Download the JSON key and replace the content of the following configmap. Apply the file like the last one when finished.
+
+*NOTE:* Take care of tabulations when pasting, YAML needs them to know which lines are inside the value.
+
+```yaml
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: baster-service-account
+data:
+  service-account.json: |
+    {
+    "type": "service_account",
+    ...REST OF THE GENERATED SERVICE ACCOUNT...
+    }
+```
+
 ### Step 3: Configure baster.
+
+Baster is configured using an [HCL](https://github.com/hashicorp/hcl) file. We provide here an example configuration but you'll need to customize it to your needs using our [documentation](Configuration).
+
+```yaml
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: baster-settings
+data:
+  config.yml: |
+    acme {
+      email = "foo@example.com"
+    }
+
+    domain "foo" {
+      hostname = "foo.example.com"
+      service = "foo"
+    }
+```
 
 ### Step 4: Create baster.
 
