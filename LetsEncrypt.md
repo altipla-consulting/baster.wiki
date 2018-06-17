@@ -7,7 +7,7 @@ acme {
 }
 ```
 
-You can also configure the staging server instead of the real one to emit test certificates to try the system before commiting to the production quota of 7certificates/week per hostname.
+You can also configure the staging server instead of the real one to emit test certificates to try the system before commiting to the production quota of 7 certificates/week per hostname.
 
 ```hcl
 acme {
