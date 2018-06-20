@@ -6,5 +6,6 @@
 * It supports HTTP/2 *out of the box*.
 * Health checks to allow Kubernetes to restart the container if it has problems.
 * Redirect every request using an external service with our hook.
-* Measure latencies and monitor the uptime and requests using a [TICK stack](https://www.influxdata.com/time-series-platform/).
+* Measure latencies and monitor the uptime and requests using Stackdriver.
+* Log every request to stdout to have a copy of the latests ones in Stackdriver Logging.
 * Export the log of every request to BigQuery.
